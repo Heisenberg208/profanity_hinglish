@@ -1,6 +1,6 @@
 [project]
 name = "profanity-hinglish"
-version = "0.1.0"
+version = "0.1.1"
 description = "A lightweight profanity filter for English and Hinglish text, built on top of better_profanity."
 authors = [
     { name = "Poornachandra A N", email = "poornachandra308@gmail.com" }
@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9,<3.13"
 
 dependencies = [
-    "better-profanity (>=0.7.0,<0.8.0)"
+    "better-profanity>=0.7.0,<0.8.0"
 ]
 [tool.poetry]
 packages = [
